@@ -1,0 +1,252 @@
+.emergency-page {
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+}
+
+.emergency-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.sos-section {
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.sos-header h1 {
+  font-size: 36px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.sos-main {
+  margin-bottom: 48px;
+}
+
+.sos-button {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(220,38,38,0.18), rgba(220,38,38,0.12));
+  border: 8px solid rgba(255,255,255,0.04);
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  margin: 0 auto 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.sos-button:hover {
+  transform: scale(1.05);
+}
+
+.sos-button.active {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.sos-icon {
+  font-size: 64px;
+}
+
+.sos-info h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.emergency-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.emergency-number-card {
+  background-color: var(--bg-secondary);
+  padding: 24px;
+  border-radius: var(--border-radius);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.number-icon {
+  font-size: 40px;
+}
+
+.emergency-link {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.contacts-section {
+  margin-bottom: 32px;
+}
+
+.contacts-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.contacts-header h2 {
+  font-size: 28px;
+  color: var(--text-primary);
+}
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.contact-card {
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  display: flex;
+  gap: 16px;
+}
+
+.contact-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--secondary-color), #34d399);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.contact-info h3 {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.contact-phone {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.contact-relationship {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.contact-delete {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--text-light);
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.contact-delete:hover {
+  background-color: rgba(220,38,38,0.08);
+  color: var(--danger-color);
+}
+
+.empty-contacts {
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-lg);
+  padding: 48px;
+  text-align: center;
+}
+
+.safety-tips {
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+.safety-tips h2 {
+  font-size: 28px;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.tip-card {
+  display: flex;
+  gap: 16px;
+}
+
+.tip-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.tip-card h3 {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.tip-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.add-contact-form {
+  padding: 8px 0;
+}
+
+@media (max-width: 768px) {
+  .emergency-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
